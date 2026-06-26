@@ -1,0 +1,14 @@
+microdados_enem_2025/
+node_modules/
+# Python
+__pycache__/
+*.pyc
+
+# Arquivos de dados gerados
+*.parquet
+backend/tabela_escola_2025.csv
+
+# Node
+enem-frontend/node_modules/
+enem-frontend/dist/
+enem-frontend/build/

@@ -1,0 +1,8 @@
+<<<<<<< HEAD
+PS C:\enem> python -m venv .venv
+PS C:\enem> .venv\Scripts\Activate.ps1
+=======
+PS C:\enem> python -m venv .venv
+PS C:\enem> .venv\Scripts\Activate.ps1
+>>>>>>> afad66ffef112ac21e6873b805a6663837f81c82
+(.venv) PS C:\enem>
